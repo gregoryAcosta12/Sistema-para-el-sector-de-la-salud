@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Estilos base */
+* {
+  border-color: #e9d5ff;  /* Cambiado a lavanda */
+}
+
+body {
+  background-color: #faf5ff;  /* Cambiado a lavanda muy claro */
+  color: #6b21a8;  /* Cambiado a morado oscuro */
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Utilidades personalizadas */
+@layer utilities {
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 6s ease infinite;
+  }
+  
+  @keyframes gradient {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  
+  .glass-effect {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(168, 85, 247, 0.2);  /* Cambiado a morado */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Animaciones */
+  @keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+  
+  .animate-slide-down {
+    animation: slideDown 0.5s ease-out;
+  }
+  
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  /* Badge de emergencia */
+  .emergency-pulse {
+    animation: emergencyPulse 1.5s ease-in-out infinite;
+  }
+  
+  @keyframes emergencyPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+}
