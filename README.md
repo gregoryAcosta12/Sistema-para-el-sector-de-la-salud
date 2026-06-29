@@ -40,7 +40,7 @@ Modulo del dasboard
 <img width="1835" height="890" alt="image" src="https://github.com/user-attachments/assets/62a239fb-3dbe-4085-b384-54469c59e612" />
 
 Modulo de pacientes
-<img width="1722" height="880" alt="image" src="https://github.com/user-attachments/assets/d6a165e3-27ec-4d81-a4cc-9f5ff71c5553" />
+<img width="1897" height="902" alt="image" src="https://github.com/user-attachments/assets/af124129-5da4-4a77-8d55-6165ee2be7e5" />
 
 Modulo de emergencias:
 <img width="1740" height="871" alt="image" src="https://github.com/user-attachments/assets/00d14341-b6d3-4a2b-8ae8-9b562ffab906" />
@@ -58,7 +58,9 @@ Modulo del personal
 <img width="1582" height="870" alt="image" src="https://github.com/user-attachments/assets/6dd9e9c5-9ed1-4a70-816d-9756e45edc46" />
 
 Modulo de citas
-<img width="1582" height="870" alt="image" src="https://github.com/user-attachments/assets/adb37a81-ca2a-4929-9274-8686707520c5" />
+<img width="1817" height="886" alt="image" src="https://github.com/user-attachments/assets/0722cc88-6019-410e-8632-e6b391452282" />
+
+<img width="1787" height="700" alt="image" src="https://github.com/user-attachments/assets/ce880581-969a-487c-b3c2-0951de74635a" />
 
 Modulo de notificaciones
 <img width="711" height="637" alt="image" src="https://github.com/user-attachments/assets/5bfc3b7a-556e-447d-bbe7-c0c4bc7fb335" />
