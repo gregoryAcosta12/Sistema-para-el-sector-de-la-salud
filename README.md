@@ -55,7 +55,7 @@ Modulo de chats
 <img width="1622" height="741" alt="image" src="https://github.com/user-attachments/assets/cd63c1ba-3900-495f-a784-f312761078b7" />
 
 Modulo del personal
-<img width="1582" height="870" alt="image" src="https://github.com/user-attachments/assets/6dd9e9c5-9ed1-4a70-816d-9756e45edc46" />
+<img width="1801" height="870" alt="image" src="https://github.com/user-attachments/assets/4d76f2e0-d3c4-4e8a-a07d-2a59ff024bbf" />
 
 Modulo de citas
 <img width="1817" height="886" alt="image" src="https://github.com/user-attachments/assets/0722cc88-6019-410e-8632-e6b391452282" />
